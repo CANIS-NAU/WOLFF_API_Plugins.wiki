@@ -26,6 +26,8 @@
 
 Add sizes to arguments based on the API documentation
 
-Add link to API documentation here
-https://www.etsy.com/developers/documentation 
+Add link to API documentation here:
+
+https://www.etsy.com/developers/documentation
+ 
 https://www.tumblr.com/docs/en/api/v2 
