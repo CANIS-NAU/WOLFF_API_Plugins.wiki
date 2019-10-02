@@ -24,3 +24,5 @@ Add link to API documentation here:
 https://www.etsy.com/developers/documentation
  
 https://www.tumblr.com/docs/en/api/v2 
+
+Variable (x) [y,z] Represents an enum with x number of options, whose minimum length is y and maximum length is z.
