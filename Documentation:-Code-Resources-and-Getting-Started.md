@@ -86,8 +86,7 @@ The EtsyListingStock table is used to keep track of the number of items that are
 In future iterations, it is probably best to move away from the file system structure described in the "Authentication" section and use a database instead. 
 
 ## Detailed Code Documentation 
-For detailed documentation of the code, please refer to [this document](https://github.com/CANIS-NAU/WOLFF_API_Plugins/blob/master/doc/database_schema.pdf), where the details of each class and member method are included. For an illustrative example of the logic flow of the program when interacting with the Etsy servers, please refer to this article. **TODO: Link**. 
-
+For detailed documentation of the code, please refer to [this document](https://github.com/CANIS-NAU/WOLFF_API_Plugins/blob/master/doc/database_schema.pdf), where the details of each class and member method are included. For an illustrative example of the logic flow of the program when interacting with the Etsy servers, please refer to [this article](https://github.com/CANIS-NAU/WOLFF_API_Plugins/wiki/Documentation:-Code-Walkthrough-of-Etsy-Services).
 # Minimum Working Example 
 Once the above has been completed, you should be ready to use the client and proxy server software. In this example, we focus on the ```create_listing``` method of the Etsy API. To begin, ensure that you are in the ```WOLFF_API_Plugins``` directory that is created when the repository is cloned. To post a listing to Etsy, 3 scripts are involved: 
 - [simple_etsy_client.py](https://github.com/CANIS-NAU/WOLFF_API_Plugins/blob/master/simple_etsy_client.py) -- The script that emulates the end-user-device that will make the request.
