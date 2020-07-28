@@ -170,7 +170,7 @@ All of the methods a client is specialized with will have the same basic set of 
 The kwargs argument will be unique to each of the methods taht is supported, and this is the dictionary that is passed into the original argument of the APIHook method (remember that from earlier?). 
 The new method is the string name name of the method, such as ```create_listing``` for the create listing API method. 
 
-**Setting up the args for the new method**. Once we fart 
+**Setting up the args for the new method**. 
 
 ```python
             m_args[ 'method' ] = dict()
